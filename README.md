@@ -22,6 +22,7 @@ A especificação está em [`docs/problema.md`](docs/problema.md).
 - **[P4-ETAPA-04] Implementação orientada a objetos** — [`poo/`](poo/), reflexão em [`poo/reflexão.md`](poo/reflexão.md)
 - **[P4-ETAPA-05] Comparação entre imperativo e POO** — [`docs/comparacao-imperativo-poo.md`](docs/comparacao-imperativo-poo.md)
 - **[P4-ETAPA-06] Implementação funcional** — [`funcional/`](funcional/), reflexão em [`funcional/reflexão.md`](funcional/reflexão.md)
+- **[P4-ETAPA-07] Implementação lógica** — [`logico/`](logico/), consultas em [`logico/consultas.md`](logico/consultas.md)
 
 ## Estrutura
 
@@ -46,12 +47,14 @@ projeto-p4-eduardo-alves-carvalho/
 │   ├── reflexão.md          funções puras/impuras e reflexão da etapa
 │   └── testes_casos.py      validação contra os casos da Etapa 02
 ├── logico/
+│   ├── caixa.pl             base de conhecimento (fatos e regras, em Prolog)
+│   ├── consultas.md         modelagem e as consultas da etapa
+│   └── testes_casos.pl      validação contra os casos da Etapa 02
 └── integrado/
 ```
 
 ## Linguagens
 
-Python nos paradigmas imperativo, orientado a objetos e funcional. O paradigma
-lógico deve usar Prolog, mas a decisão fica em aberto até a etapa
-correspondente. A justificativa de cada escolha está na seção 11 de
+Python nos paradigmas imperativo, orientado a objetos e funcional, e Prolog
+(SWI-Prolog) no paradigma lógico. A justificativa de cada escolha está na seção 11 de
 [`docs/problema.md`](docs/problema.md).
